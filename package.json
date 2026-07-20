@@ -1,0 +1,17 @@
+{
+  "name": "n8n-old-version",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "N8N_PORT=3000 N8N_LISTEN_ADDRESS=0.0.0.0 N8N_HOST=0.0.0.0 N8N_PROTOCOL=https N8N_COOKIE_SECURE=true N8N_COOKIE_SAME_SITE=none N8N_DIAGNOSTICS_ENABLED=false N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=false npx n8n start",
+    "build": "echo 'No build step required'",
+    "lint": "echo 'No lint step required'",
+    "start": "n8n start"
+  },
+  "dependencies": {
+    "n8n": "0.236.3"
+  }
+}
